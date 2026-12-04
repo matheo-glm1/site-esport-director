@@ -1,7 +1,7 @@
 window.SITE_CONFIG = {
   "gameName": "Esports Director",
   "tagline": "Construisez votre organisation esport, de l'académie au sommet du circuit Valostrike",
-  "version": "V0.4.1",
+  "version": "V0.4.2",
   "description": "Esports Director vous met à la tête d'une organisation esport sur Valostrike, un tactical-shooter fictif façon Valorant. Recrutez et coachez vos joueurs, négociez avec des sponsors selon leur notoriété, concevez votre propre catalogue de produits dérivés, et faites grimper votre structure à travers un circuit compétitif hiérarchisé, des ligues Challengers jusqu'au sommet international.",
   "features": [
     "Gestion complète de club : recrutement, contrats, coaching et progression des joueurs",
@@ -49,11 +49,15 @@ window.SITE_CONFIG = {
     }
   ],
   "betaNotice": "Version bêta réservée aux testeurs. Le jeu est encore en développement : des bugs et des changements d'équilibrage sont attendus, et vos retours sont précieux.",
-  "downloadUrl": "https://github.com/matheo-glm1/site-esport-director/releases/download/V0.4.1/V0.4.1.zip",
+  "downloadUrl": "https://github.com/matheo-glm1/site-esport-director/releases/download/V0.4.2/V0.4.2.zip",
   "downloadButtonLabel": "",
   "downloadNote": "Windows uniquement · environ 390 Mo · aucune installation : dézippez le dossier, puis double-cliquez sur « Esports Director.exe ».",
   "downloadHelpText": "Un bug, un plantage, une idée ? Écrivez-nous depuis la page Contact en précisant la version du jeu (affichée en bas du menu principal) et ce que vous faisiez au moment du problème.",
   "changelog": [
+    {
+      "version": "V0.4.2",
+      "highlight": "Multijoueur : salon de 2 à 8 directeurs, ligue commune en Valostrike, Global Strike 2 et Rocket Champ, directs des autres directeurs en spectateur et chat. Réseaux plus cohérents avec la partie, mails et contrats plus justes, lancement plus fiable et plus aucune alerte du pare-feu Windows au démarrage."
+    },
     {
       "version": "V0.4.1",
       "highlight": "Visages 3D uniques pour les joueurs et le staff, salle de presse retravaillée avec de nouvelles questions, choix de la devise (euro, dollar, livre), nouvel écran de chargement, nouveau logo et chargement des cartes en direct 3D nettement plus rapide."
